@@ -1,0 +1,16 @@
+{
+  "name": "chainlink-price-consumer",
+  "version": "1.0.0",
+  "description": "On-chain ETH/USD price feed consumer using Chainlink V3 Aggregator",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@chainlink/contracts": "^1.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0"
+  }
+}
